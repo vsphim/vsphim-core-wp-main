@@ -4,7 +4,7 @@
  * Description: VSPHIM CORE được MOD lại từ Ophim Core cho wordpress. CMS tạo website xem phim với nhiều giao diện đa dạng, dữ liệu phim miễn phí. Chỉ nên tải mã nguồn chính thức từ diễn đàn <a href="https://nguon.vsphim.com/">https://nguon.vsphim.com/</a>
  * Version: 1.0.1
  * Author: OPhimCC
- * Author URI: https://ophim.cc
+ * Author URI: https://nguon.vsphim.com
  */
 if ( ! defined( 'WPINC' ) ) {
     die;
